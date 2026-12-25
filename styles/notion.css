@@ -554,3 +554,18 @@ span.notion-blue {
 span.notion-teal {
   color: #67975F !important;
 }
+
+.notion-page-cover-wrapper {
+  height: clamp(140px, 25vw, 300px) !important;
+  min-height: 0 !important;
+  max-height: none !important;
+}
+
+.notion-page-cover-wrapper img.notion-page-cover {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  object-fit: cover;
+}
