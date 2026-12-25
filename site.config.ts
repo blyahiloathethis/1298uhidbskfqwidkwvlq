@@ -9,9 +9,9 @@ export default siteConfig({
   rootNotionSpaceId: null,
 
   // basic site info (required)
-  name: 'QWRlbGVf',
-  domain: 'r1999-vmvydglu.vercel.app',
-  author: 'Q',
+  name: 'Was bleibt',
+  domain: 'https://me1nhausbrennt-yaaay.vercel.app/',
+  author: '昨日雨声轻',
 
   // open graph metadata (optional)
   description: '#',
